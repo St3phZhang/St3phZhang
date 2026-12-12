@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="440" viewBox="0 0 1000 440" role="img" aria-labelledby="title description">
-<title id="title">Daily token usage · 13 Nov – 12 Dec 2026 · 11,777,182,438 tokens</title>
-<desc id="description">Codex 4,533,785,851 · Claude Code 7,243,396,587 · Gemini CLI 0 · OpenCode 0. 29 active days. Cache reads 97.0%. Peak 1,844,859,103 on 9 Dec. Australia/Sydney, including the current day.</desc>
+<title id="title">Daily token usage · 13 Nov – 12 Dec 2026 · 14,279,126,068 tokens</title>
+<desc id="description">Codex 4,534,579,050 · Claude Code 7,248,066,259 · OpenCode 2,496,480,759. 29 active days. Cache reads 96.8%. Peak 1,844,859,103 on 9 Dec. Australia/Sydney, including the current day.</desc>
 <defs>
 <clipPath id="frame"><rect width="1000" height="440" rx="9"/></clipPath>
 <pattern width="4" height="4" id="dither" patternUnits="userSpaceOnUse"><rect width="4" height="4" fill="#fff"/><path d="M0 0h2v2H0zM2 2h2v2H2z" fill="#141413"/></pattern>
@@ -42,22 +42,19 @@
 <rect x="3" y="22.1" width="4" height="0.68" rx="0" fill="#945285" />
 <rect x="3" y="22.75" width="4" height="0.68" rx="0" fill="#368aca" />
 </g>
-<path d="M2 0h1v1h-1zM3 0h1v1h-1zM1 1h1v1h-1zM2 1h1v1h-1zM3 1h1v1h-1zM0 2h1v1h-1zM1 2h1v1h-1zM2 2h1v1h-1zM3 2h1v1h-1zM2 3h1v1h-1zM3 3h1v1h-1zM2 4h1v1h-1zM3 4h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM2 6h1v1h-1zM3 6h1v1h-1zM2 7h1v1h-1zM3 7h1v1h-1zM2 8h1v1h-1zM3 8h1v1h-1zM0 9h1v1h-1zM1 9h1v1h-1zM2 9h1v1h-1zM3 9h1v1h-1zM4 9h1v1h-1zM8 0h1v1h-1zM9 0h1v1h-1zM7 1h1v1h-1zM8 1h1v1h-1zM9 1h1v1h-1zM6 2h1v1h-1zM7 2h1v1h-1zM8 2h1v1h-1zM9 2h1v1h-1zM8 3h1v1h-1zM9 3h1v1h-1zM8 4h1v1h-1zM9 4h1v1h-1zM8 5h1v1h-1zM9 5h1v1h-1zM8 6h1v1h-1zM9 6h1v1h-1zM8 7h1v1h-1zM9 7h1v1h-1zM8 8h1v1h-1zM9 8h1v1h-1zM6 9h1v1h-1zM7 9h1v1h-1zM8 9h1v1h-1zM9 9h1v1h-1zM10 9h1v1h-1zM12 8h1v1h-1zM13 8h1v1h-1zM12 9h1v1h-1zM13 9h1v1h-1zM15 0h1v1h-1zM16 0h1v1h-1zM17 0h1v1h-1zM18 0h1v1h-1zM19 0h1v1h-1zM20 0h1v1h-1zM19 1h1v1h-1zM20 1h1v1h-1zM19 2h1v1h-1zM20 2h1v1h-1zM18 3h1v1h-1zM19 3h1v1h-1zM18 4h1v1h-1zM19 4h1v1h-1zM17 5h1v1h-1zM18 5h1v1h-1zM17 6h1v1h-1zM18 6h1v1h-1zM16 7h1v1h-1zM17 7h1v1h-1zM16 8h1v1h-1zM17 8h1v1h-1zM16 9h1v1h-1zM17 9h1v1h-1zM23 0h1v1h-1zM24 0h1v1h-1zM25 0h1v1h-1zM26 0h1v1h-1zM22 1h1v1h-1zM23 1h1v1h-1zM26 1h1v1h-1zM27 1h1v1h-1zM22 2h1v1h-1zM23 2h1v1h-1zM26 2h1v1h-1zM27 2h1v1h-1zM22 3h1v1h-1zM23 3h1v1h-1zM26 3h1v1h-1zM27 3h1v1h-1zM23 4h1v1h-1zM24 4h1v1h-1zM25 4h1v1h-1zM26 4h1v1h-1zM22 5h1v1h-1zM23 5h1v1h-1zM26 5h1v1h-1zM27 5h1v1h-1zM22 6h1v1h-1zM23 6h1v1h-1zM26 6h1v1h-1zM27 6h1v1h-1zM22 7h1v1h-1zM23 7h1v1h-1zM26 7h1v1h-1zM27 7h1v1h-1zM22 8h1v1h-1zM23 8h1v1h-1zM26 8h1v1h-1zM27 8h1v1h-1zM23 9h1v1h-1zM24 9h1v1h-1zM25 9h1v1h-1zM26 9h1v1h-1zM29 0h1v1h-1zM30 0h1v1h-1zM31 0h1v1h-1zM32 0h1v1h-1zM33 0h1v1h-1zM29 1h1v1h-1zM30 1h1v1h-1zM33 1h1v1h-1zM34 1h1v1h-1zM29 2h1v1h-1zM30 2h1v1h-1zM33 2h1v1h-1zM34 2h1v1h-1zM29 3h1v1h-1zM30 3h1v1h-1zM33 3h1v1h-1zM34 3h1v1h-1zM29 4h1v1h-1zM30 4h1v1h-1zM31 4h1v1h-1zM32 4h1v1h-1zM33 4h1v1h-1zM29 5h1v1h-1zM30 5h1v1h-1zM33 5h1v1h-1zM34 5h1v1h-1zM29 6h1v1h-1zM30 6h1v1h-1zM33 6h1v1h-1zM34 6h1v1h-1zM29 7h1v1h-1zM30 7h1v1h-1zM33 7h1v1h-1zM34 7h1v1h-1zM29 8h1v1h-1zM30 8h1v1h-1zM33 8h1v1h-1zM34 8h1v1h-1zM29 9h1v1h-1zM30 9h1v1h-1zM31 9h1v1h-1zM32 9h1v1h-1zM33 9h1v1h-1z" fill="#141413" stroke="none" stroke-width="1" transform="translate(163 95) scale(5)"/>
-<path d="M1 2h1v1h-1zM2 2h1v1h-1zM0 3h1v1h-1zM1 3h1v1h-1zM2 3h1v1h-1zM3 3h1v1h-1zM4 3h1v1h-1zM1 4h1v1h-1zM2 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM1 6h1v1h-1zM2 6h1v1h-1zM1 7h1v1h-1zM2 7h1v1h-1zM1 8h1v1h-1zM2 8h1v1h-1zM2 9h1v1h-1zM3 9h1v1h-1zM4 9h1v1h-1zM7 3h1v1h-1zM8 3h1v1h-1zM9 3h1v1h-1zM10 3h1v1h-1zM6 4h1v1h-1zM7 4h1v1h-1zM10 4h1v1h-1zM11 4h1v1h-1zM6 5h1v1h-1zM7 5h1v1h-1zM10 5h1v1h-1zM11 5h1v1h-1zM6 6h1v1h-1zM7 6h1v1h-1zM10 6h1v1h-1zM11 6h1v1h-1zM6 7h1v1h-1zM7 7h1v1h-1zM10 7h1v1h-1zM11 7h1v1h-1zM6 8h1v1h-1zM7 8h1v1h-1zM10 8h1v1h-1zM11 8h1v1h-1zM7 9h1v1h-1zM8 9h1v1h-1zM9 9h1v1h-1zM10 9h1v1h-1zM13 0h1v1h-1zM14 0h1v1h-1zM13 1h1v1h-1zM14 1h1v1h-1zM13 2h1v1h-1zM14 2h1v1h-1zM13 3h1v1h-1zM14 3h1v1h-1zM17 3h1v1h-1zM18 3h1v1h-1zM13 4h1v1h-1zM14 4h1v1h-1zM16 4h1v1h-1zM17 4h1v1h-1zM13 5h1v1h-1zM14 5h1v1h-1zM15 5h1v1h-1zM16 5h1v1h-1zM13 6h1v1h-1zM14 6h1v1h-1zM15 6h1v1h-1zM13 7h1v1h-1zM14 7h1v1h-1zM15 7h1v1h-1zM16 7h1v1h-1zM13 8h1v1h-1zM14 8h1v1h-1zM16 8h1v1h-1zM17 8h1v1h-1zM13 9h1v1h-1zM14 9h1v1h-1zM17 9h1v1h-1zM18 9h1v1h-1zM21 3h1v1h-1zM22 3h1v1h-1zM23 3h1v1h-1zM24 3h1v1h-1zM20 4h1v1h-1zM21 4h1v1h-1zM24 4h1v1h-1zM25 4h1v1h-1zM20 5h1v1h-1zM21 5h1v1h-1zM24 5h1v1h-1zM25 5h1v1h-1zM20 6h1v1h-1zM21 6h1v1h-1zM22 6h1v1h-1zM23 6h1v1h-1zM24 6h1v1h-1zM25 6h1v1h-1zM20 7h1v1h-1zM21 7h1v1h-1zM20 8h1v1h-1zM21 8h1v1h-1zM25 8h1v1h-1zM21 9h1v1h-1zM22 9h1v1h-1zM23 9h1v1h-1zM24 9h1v1h-1zM27 3h1v1h-1zM28 3h1v1h-1zM29 3h1v1h-1zM30 3h1v1h-1zM31 3h1v1h-1zM27 4h1v1h-1zM28 4h1v1h-1zM31 4h1v1h-1zM32 4h1v1h-1zM27 5h1v1h-1zM28 5h1v1h-1zM31 5h1v1h-1zM32 5h1v1h-1zM27 6h1v1h-1zM28 6h1v1h-1zM31 6h1v1h-1zM32 6h1v1h-1zM27 7h1v1h-1zM28 7h1v1h-1zM31 7h1v1h-1zM32 7h1v1h-1zM27 8h1v1h-1zM28 8h1v1h-1zM31 8h1v1h-1zM32 8h1v1h-1zM27 9h1v1h-1zM28 9h1v1h-1zM31 9h1v1h-1zM32 9h1v1h-1zM35 3h1v1h-1zM36 3h1v1h-1zM37 3h1v1h-1zM38 3h1v1h-1zM39 3h1v1h-1zM34 4h1v1h-1zM35 4h1v1h-1zM34 5h1v1h-1zM35 5h1v1h-1zM35 6h1v1h-1zM36 6h1v1h-1zM37 6h1v1h-1zM38 6h1v1h-1zM38 7h1v1h-1zM39 7h1v1h-1zM38 8h1v1h-1zM39 8h1v1h-1zM34 9h1v1h-1zM35 9h1v1h-1zM36 9h1v1h-1zM37 9h1v1h-1zM38 9h1v1h-1z" fill="#141413" stroke="none" stroke-width="1" transform="translate(352 125) scale(2)"/>
+<path d="M2 0h1v1h-1zM3 0h1v1h-1zM1 1h1v1h-1zM2 1h1v1h-1zM3 1h1v1h-1zM0 2h1v1h-1zM1 2h1v1h-1zM2 2h1v1h-1zM3 2h1v1h-1zM2 3h1v1h-1zM3 3h1v1h-1zM2 4h1v1h-1zM3 4h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM2 6h1v1h-1zM3 6h1v1h-1zM2 7h1v1h-1zM3 7h1v1h-1zM2 8h1v1h-1zM3 8h1v1h-1zM0 9h1v1h-1zM1 9h1v1h-1zM2 9h1v1h-1zM3 9h1v1h-1zM4 9h1v1h-1zM10 0h1v1h-1zM11 0h1v1h-1zM9 1h1v1h-1zM10 1h1v1h-1zM11 1h1v1h-1zM8 2h1v1h-1zM9 2h1v1h-1zM10 2h1v1h-1zM11 2h1v1h-1zM7 3h1v1h-1zM8 3h1v1h-1zM10 3h1v1h-1zM11 3h1v1h-1zM7 4h1v1h-1zM8 4h1v1h-1zM10 4h1v1h-1zM11 4h1v1h-1zM6 5h1v1h-1zM7 5h1v1h-1zM10 5h1v1h-1zM11 5h1v1h-1zM6 6h1v1h-1zM7 6h1v1h-1zM10 6h1v1h-1zM11 6h1v1h-1zM6 7h1v1h-1zM7 7h1v1h-1zM8 7h1v1h-1zM9 7h1v1h-1zM10 7h1v1h-1zM11 7h1v1h-1zM12 7h1v1h-1zM10 8h1v1h-1zM11 8h1v1h-1zM10 9h1v1h-1zM11 9h1v1h-1zM14 8h1v1h-1zM15 8h1v1h-1zM14 9h1v1h-1zM15 9h1v1h-1zM18 0h1v1h-1zM19 0h1v1h-1zM20 0h1v1h-1zM21 0h1v1h-1zM17 1h1v1h-1zM18 1h1v1h-1zM21 1h1v1h-1zM22 1h1v1h-1zM17 2h1v1h-1zM18 2h1v1h-1zM21 2h1v1h-1zM22 2h1v1h-1zM21 3h1v1h-1zM22 3h1v1h-1zM20 4h1v1h-1zM21 4h1v1h-1zM19 5h1v1h-1zM20 5h1v1h-1zM18 6h1v1h-1zM19 6h1v1h-1zM17 7h1v1h-1zM18 7h1v1h-1zM17 8h1v1h-1zM18 8h1v1h-1zM17 9h1v1h-1zM18 9h1v1h-1zM19 9h1v1h-1zM20 9h1v1h-1zM21 9h1v1h-1zM22 9h1v1h-1zM25 0h1v1h-1zM26 0h1v1h-1zM27 0h1v1h-1zM28 0h1v1h-1zM24 1h1v1h-1zM25 1h1v1h-1zM28 1h1v1h-1zM29 1h1v1h-1zM24 2h1v1h-1zM25 2h1v1h-1zM28 2h1v1h-1zM29 2h1v1h-1zM24 3h1v1h-1zM25 3h1v1h-1zM28 3h1v1h-1zM29 3h1v1h-1zM25 4h1v1h-1zM26 4h1v1h-1zM27 4h1v1h-1zM28 4h1v1h-1zM24 5h1v1h-1zM25 5h1v1h-1zM28 5h1v1h-1zM29 5h1v1h-1zM24 6h1v1h-1zM25 6h1v1h-1zM28 6h1v1h-1zM29 6h1v1h-1zM24 7h1v1h-1zM25 7h1v1h-1zM28 7h1v1h-1zM29 7h1v1h-1zM24 8h1v1h-1zM25 8h1v1h-1zM28 8h1v1h-1zM29 8h1v1h-1zM25 9h1v1h-1zM26 9h1v1h-1zM27 9h1v1h-1zM28 9h1v1h-1zM31 0h1v1h-1zM32 0h1v1h-1zM33 0h1v1h-1zM34 0h1v1h-1zM35 0h1v1h-1zM31 1h1v1h-1zM32 1h1v1h-1zM35 1h1v1h-1zM36 1h1v1h-1zM31 2h1v1h-1zM32 2h1v1h-1zM35 2h1v1h-1zM36 2h1v1h-1zM31 3h1v1h-1zM32 3h1v1h-1zM35 3h1v1h-1zM36 3h1v1h-1zM31 4h1v1h-1zM32 4h1v1h-1zM33 4h1v1h-1zM34 4h1v1h-1zM35 4h1v1h-1zM31 5h1v1h-1zM32 5h1v1h-1zM35 5h1v1h-1zM36 5h1v1h-1zM31 6h1v1h-1zM32 6h1v1h-1zM35 6h1v1h-1zM36 6h1v1h-1zM31 7h1v1h-1zM32 7h1v1h-1zM35 7h1v1h-1zM36 7h1v1h-1zM31 8h1v1h-1zM32 8h1v1h-1zM35 8h1v1h-1zM36 8h1v1h-1zM31 9h1v1h-1zM32 9h1v1h-1zM33 9h1v1h-1zM34 9h1v1h-1zM35 9h1v1h-1z" fill="#141413" stroke="none" stroke-width="1" transform="translate(163 95) scale(4.642857142857143)"/>
+<path d="M1 2h1v1h-1zM2 2h1v1h-1zM0 3h1v1h-1zM1 3h1v1h-1zM2 3h1v1h-1zM3 3h1v1h-1zM4 3h1v1h-1zM1 4h1v1h-1zM2 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM1 6h1v1h-1zM2 6h1v1h-1zM1 7h1v1h-1zM2 7h1v1h-1zM1 8h1v1h-1zM2 8h1v1h-1zM2 9h1v1h-1zM3 9h1v1h-1zM4 9h1v1h-1zM7 3h1v1h-1zM8 3h1v1h-1zM9 3h1v1h-1zM10 3h1v1h-1zM6 4h1v1h-1zM7 4h1v1h-1zM10 4h1v1h-1zM11 4h1v1h-1zM6 5h1v1h-1zM7 5h1v1h-1zM10 5h1v1h-1zM11 5h1v1h-1zM6 6h1v1h-1zM7 6h1v1h-1zM10 6h1v1h-1zM11 6h1v1h-1zM6 7h1v1h-1zM7 7h1v1h-1zM10 7h1v1h-1zM11 7h1v1h-1zM6 8h1v1h-1zM7 8h1v1h-1zM10 8h1v1h-1zM11 8h1v1h-1zM7 9h1v1h-1zM8 9h1v1h-1zM9 9h1v1h-1zM10 9h1v1h-1zM13 0h1v1h-1zM14 0h1v1h-1zM13 1h1v1h-1zM14 1h1v1h-1zM13 2h1v1h-1zM14 2h1v1h-1zM13 3h1v1h-1zM14 3h1v1h-1zM17 3h1v1h-1zM18 3h1v1h-1zM13 4h1v1h-1zM14 4h1v1h-1zM16 4h1v1h-1zM17 4h1v1h-1zM13 5h1v1h-1zM14 5h1v1h-1zM15 5h1v1h-1zM16 5h1v1h-1zM13 6h1v1h-1zM14 6h1v1h-1zM15 6h1v1h-1zM13 7h1v1h-1zM14 7h1v1h-1zM15 7h1v1h-1zM16 7h1v1h-1zM13 8h1v1h-1zM14 8h1v1h-1zM16 8h1v1h-1zM17 8h1v1h-1zM13 9h1v1h-1zM14 9h1v1h-1zM17 9h1v1h-1zM18 9h1v1h-1zM21 3h1v1h-1zM22 3h1v1h-1zM23 3h1v1h-1zM24 3h1v1h-1zM20 4h1v1h-1zM21 4h1v1h-1zM24 4h1v1h-1zM25 4h1v1h-1zM20 5h1v1h-1zM21 5h1v1h-1zM24 5h1v1h-1zM25 5h1v1h-1zM20 6h1v1h-1zM21 6h1v1h-1zM22 6h1v1h-1zM23 6h1v1h-1zM24 6h1v1h-1zM25 6h1v1h-1zM20 7h1v1h-1zM21 7h1v1h-1zM20 8h1v1h-1zM21 8h1v1h-1zM25 8h1v1h-1zM21 9h1v1h-1zM22 9h1v1h-1zM23 9h1v1h-1zM24 9h1v1h-1zM27 3h1v1h-1zM28 3h1v1h-1zM29 3h1v1h-1zM30 3h1v1h-1zM31 3h1v1h-1zM27 4h1v1h-1zM28 4h1v1h-1zM31 4h1v1h-1zM32 4h1v1h-1zM27 5h1v1h-1zM28 5h1v1h-1zM31 5h1v1h-1zM32 5h1v1h-1zM27 6h1v1h-1zM28 6h1v1h-1zM31 6h1v1h-1zM32 6h1v1h-1zM27 7h1v1h-1zM28 7h1v1h-1zM31 7h1v1h-1zM32 7h1v1h-1zM27 8h1v1h-1zM28 8h1v1h-1zM31 8h1v1h-1zM32 8h1v1h-1zM27 9h1v1h-1zM28 9h1v1h-1zM31 9h1v1h-1zM32 9h1v1h-1zM35 3h1v1h-1zM36 3h1v1h-1zM37 3h1v1h-1zM38 3h1v1h-1zM39 3h1v1h-1zM34 4h1v1h-1zM35 4h1v1h-1zM34 5h1v1h-1zM35 5h1v1h-1zM35 6h1v1h-1zM36 6h1v1h-1zM37 6h1v1h-1zM38 6h1v1h-1zM38 7h1v1h-1zM39 7h1v1h-1zM38 8h1v1h-1zM39 8h1v1h-1zM34 9h1v1h-1zM35 9h1v1h-1zM36 9h1v1h-1zM37 9h1v1h-1zM38 9h1v1h-1z" fill="#141413" stroke="none" stroke-width="1" transform="translate(348.78571428571433 125) scale(2)"/>
 <text x="163" y="174" fill="#141413" font-size="19" font-family="Menlo, Consolas, Liberation Mono, monospace" font-weight="700" text-anchor="start" letter-spacing="0" >13 Nov – 12 Dec 2026</text>
 <path d="M466 83v99" fill="none" stroke="#141413" stroke-width="2" />
-<rect x="490" y="97" width="17" height="17" rx="0" fill="#141413" stroke="#141413" stroke-width="2"/>
-<text x="518" y="112" fill="#141413" font-size="17" font-family="Menlo, Consolas, Liberation Mono, monospace" font-weight="700" text-anchor="start" letter-spacing="0" >Codex</text>
-<text x="709" y="112" fill="#141413" font-size="17" font-family="Menlo, Consolas, Liberation Mono, monospace" font-weight="700" text-anchor="end" letter-spacing="0" >4.53B</text>
-<rect x="490" y="143" width="17" height="17" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="2"/>
-<text x="518" y="158" fill="#141413" font-size="17" font-family="Menlo, Consolas, Liberation Mono, monospace" font-weight="700" text-anchor="start" letter-spacing="0" >Claude Code</text>
-<text x="709" y="158" fill="#141413" font-size="17" font-family="Menlo, Consolas, Liberation Mono, monospace" font-weight="700" text-anchor="end" letter-spacing="0" >7.24B</text>
-<rect x="728" y="97" width="17" height="17" rx="0" fill="url(#stripe)" stroke="#141413" stroke-width="2"/>
-<text x="756" y="112" fill="#141413" font-size="17" font-family="Menlo, Consolas, Liberation Mono, monospace" font-weight="700" text-anchor="start" letter-spacing="0" >Gemini CLI</text>
-<text x="947" y="112" fill="#141413" font-size="17" font-family="Menlo, Consolas, Liberation Mono, monospace" font-weight="700" text-anchor="end" letter-spacing="0" >0</text>
-<rect x="728" y="143" width="17" height="17" rx="0" fill="url(#shade)" stroke="#141413" stroke-width="2"/>
-<text x="756" y="158" fill="#141413" font-size="17" font-family="Menlo, Consolas, Liberation Mono, monospace" font-weight="700" text-anchor="start" letter-spacing="0" >OpenCode</text>
-<text x="947" y="158" fill="#141413" font-size="17" font-family="Menlo, Consolas, Liberation Mono, monospace" font-weight="700" text-anchor="end" letter-spacing="0" >0</text>
+<rect x="518" y="89" width="17" height="17" rx="0" fill="#141413" stroke="#141413" stroke-width="2"/>
+<text x="549" y="104" fill="#141413" font-size="19" font-family="Menlo, Consolas, Liberation Mono, monospace" font-weight="700" text-anchor="start" letter-spacing="0" >Codex</text>
+<text x="912" y="104" fill="#141413" font-size="19" font-family="Menlo, Consolas, Liberation Mono, monospace" font-weight="700" text-anchor="end" letter-spacing="0" >4.53B</text>
+<rect x="518" y="124" width="17" height="17" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="2"/>
+<text x="549" y="139" fill="#141413" font-size="19" font-family="Menlo, Consolas, Liberation Mono, monospace" font-weight="700" text-anchor="start" letter-spacing="0" >Claude Code</text>
+<text x="912" y="139" fill="#141413" font-size="19" font-family="Menlo, Consolas, Liberation Mono, monospace" font-weight="700" text-anchor="end" letter-spacing="0" >7.25B</text>
+<rect x="518" y="159" width="17" height="17" rx="0" fill="url(#shade)" stroke="#141413" stroke-width="2"/>
+<text x="549" y="174" fill="#141413" font-size="19" font-family="Menlo, Consolas, Liberation Mono, monospace" font-weight="700" text-anchor="start" letter-spacing="0" >OpenCode</text>
+<text x="912" y="174" fill="#141413" font-size="19" font-family="Menlo, Consolas, Liberation Mono, monospace" font-weight="700" text-anchor="end" letter-spacing="0" >2.5B</text>
 <path d="M92 328.0H942" fill="none" stroke="#141413" stroke-width="2" />
 <text x="82" y="333" fill="#141413" font-size="16" font-family="Menlo, Consolas, Liberation Mono, monospace" font-weight="400" text-anchor="end" letter-spacing="0" >0</text>
 <path d="M92 266.0H942" fill="none" stroke="#141413" stroke-width="1" stroke-dasharray="3 5"/>
@@ -65,134 +62,146 @@
 <path d="M92 204.0H942" fill="none" stroke="#141413" stroke-width="1" stroke-dasharray="3 5"/>
 <text x="82" y="209" fill="#141413" font-size="16" font-family="Menlo, Consolas, Liberation Mono, monospace" font-weight="400" text-anchor="end" letter-spacing="0" >2B</text>
 <g >
-<title>13 Nov · 399,399,598 tokens · Codex 0 · Claude Code 399,399,598 · Gemini CLI 0 · OpenCode 0</title>
+<title>13 Nov · 401,380,919 tokens · Codex 0 · Claude Code 399,399,598 · OpenCode 1,981,321</title>
 <rect x="102" y="303.237" width="18" height="24.7628" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="1.65"/>
+<rect x="102" y="302.137" width="18" height="1.1" rx="0" fill="url(#shade)" stroke="#141413" stroke-width="1.65"/>
 </g>
 <g >
-<title>14 Nov · 611,845,838 tokens · Codex 0 · Claude Code 611,845,838 · Gemini CLI 0 · OpenCode 0</title>
+<title>14 Nov · 616,148,576 tokens · Codex 0 · Claude Code 611,845,838 · OpenCode 4,302,738</title>
 <rect x="130" y="290.066" width="18" height="37.9344" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="1.65"/>
+<rect x="130" y="288.966" width="18" height="1.1" rx="0" fill="url(#shade)" stroke="#141413" stroke-width="1.65"/>
 </g>
 <g >
-<title>15 Nov · 80,669,758 tokens · Codex 0 · Claude Code 80,669,758 · Gemini CLI 0 · OpenCode 0</title>
+<title>15 Nov · 80,669,758 tokens · Codex 0 · Claude Code 80,669,758 · OpenCode 0</title>
 <rect x="158" y="322.998" width="18" height="5.00152" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="1.65"/>
 </g>
 <g >
-<title>16 Nov · 68,364,257 tokens · Codex 33,278,107 · Claude Code 35,086,150 · Gemini CLI 0 · OpenCode 0</title>
+<title>16 Nov · 68,364,257 tokens · Codex 33,278,107 · Claude Code 35,086,150 · OpenCode 0</title>
 <rect x="186" y="325.937" width="18" height="2.06324" rx="0" fill="#141413" stroke="#141413" stroke-width="1.65"/>
 <rect x="186" y="323.761" width="18" height="2.17534" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="1.65"/>
 </g>
 <g >
-<title>17 Nov · 79,146,619 tokens · Codex 50,658,689 · Claude Code 28,487,930 · Gemini CLI 0 · OpenCode 0</title>
+<title>17 Nov · 133,272,378 tokens · Codex 50,658,689 · Claude Code 28,487,930 · OpenCode 54,125,759</title>
 <rect x="214" y="324.859" width="18" height="3.14084" rx="0" fill="#141413" stroke="#141413" stroke-width="1.65"/>
 <rect x="214" y="323.093" width="18" height="1.76625" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="1.65"/>
+<rect x="214" y="319.737" width="18" height="3.3558" rx="0" fill="url(#shade)" stroke="#141413" stroke-width="1.65"/>
 </g>
 <g >
-<title>18 Nov · 298,055,828 tokens · Codex 0 · Claude Code 298,055,828 · Gemini CLI 0 · OpenCode 0</title>
+<title>18 Nov · 334,939,079 tokens · Codex 0 · Claude Code 298,055,828 · OpenCode 36,883,251</title>
 <rect x="242" y="309.521" width="18" height="18.4795" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="1.65"/>
+<rect x="242" y="307.234" width="18" height="2.28676" rx="0" fill="url(#shade)" stroke="#141413" stroke-width="1.65"/>
 </g>
 <g >
-<title>19 Nov · 454,643,028 tokens · Codex 127,358,238 · Claude Code 327,284,790 · Gemini CLI 0 · OpenCode 0</title>
+<title>19 Nov · 454,643,028 tokens · Codex 127,358,238 · Claude Code 327,284,790 · OpenCode 0</title>
 <rect x="270" y="320.104" width="18" height="7.89621" rx="0" fill="#141413" stroke="#141413" stroke-width="1.65"/>
 <rect x="270" y="299.812" width="18" height="20.2917" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="1.65"/>
 </g>
 <g >
-<title>20 Nov · 161,501,849 tokens · Codex 90,623,049 · Claude Code 70,878,800 · Gemini CLI 0 · OpenCode 0</title>
+<title>20 Nov · 161,501,849 tokens · Codex 90,623,049 · Claude Code 70,878,800 · OpenCode 0</title>
 <rect x="298" y="322.381" width="18" height="5.61863" rx="0" fill="#141413" stroke="#141413" stroke-width="1.65"/>
 <rect x="298" y="317.987" width="18" height="4.39449" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="1.65"/>
 </g>
 <g >
-<title>21 Nov · 916,369 tokens · Codex 0 · Claude Code 916,369 · Gemini CLI 0 · OpenCode 0</title>
+<title>21 Nov · 916,369 tokens · Codex 0 · Claude Code 916,369 · OpenCode 0</title>
 <rect x="326" y="326.9" width="18" height="1.1" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="1.65"/>
 </g>
 <g >
-<title>22 Nov · 0 tokens · Codex 0 · Claude Code 0 · Gemini CLI 0 · OpenCode 0</title>
+<title>22 Nov · 0 tokens · Codex 0 · Claude Code 0 · OpenCode 0</title>
 </g>
 <g >
-<title>23 Nov · 523,520,124 tokens · Codex 0 · Claude Code 523,520,124 · Gemini CLI 0 · OpenCode 0</title>
+<title>23 Nov · 523,520,124 tokens · Codex 0 · Claude Code 523,520,124 · OpenCode 0</title>
 <rect x="382" y="295.542" width="18" height="32.4582" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="1.65"/>
 </g>
 <g >
-<title>24 Nov · 338,774,661 tokens · Codex 0 · Claude Code 338,774,661 · Gemini CLI 0 · OpenCode 0</title>
+<title>24 Nov · 798,778,603 tokens · Codex 0 · Claude Code 338,774,661 · OpenCode 460,003,942</title>
 <rect x="410" y="306.996" width="18" height="21.004" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="1.65"/>
+<rect x="410" y="278.476" width="18" height="28.5202" rx="0" fill="url(#shade)" stroke="#141413" stroke-width="1.65"/>
 </g>
 <g >
-<title>25 Nov · 158,441,382 tokens · Codex 0 · Claude Code 158,441,382 · Gemini CLI 0 · OpenCode 0</title>
+<title>25 Nov · 1,567,156,999 tokens · Codex 0 · Claude Code 158,441,382 · OpenCode 1,408,715,617</title>
 <rect x="438" y="318.177" width="18" height="9.82337" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="1.65"/>
+<rect x="438" y="230.836" width="18" height="87.3404" rx="0" fill="url(#shade)" stroke="#141413" stroke-width="1.65"/>
 </g>
 <g >
-<title>26 Nov · 203,181,054 tokens · Codex 0 · Claude Code 203,181,054 · Gemini CLI 0 · OpenCode 0</title>
+<title>26 Nov · 204,876,917 tokens · Codex 0 · Claude Code 203,181,054 · OpenCode 1,695,863</title>
 <rect x="466" y="315.403" width="18" height="12.5972" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="1.65"/>
+<rect x="466" y="314.303" width="18" height="1.1" rx="0" fill="url(#shade)" stroke="#141413" stroke-width="1.65"/>
 </g>
 <g >
-<title>27 Nov · 166,363,338 tokens · Codex 0 · Claude Code 166,363,338 · Gemini CLI 0 · OpenCode 0</title>
+<title>27 Nov · 190,843,294 tokens · Codex 0 · Claude Code 166,363,338 · OpenCode 24,479,956</title>
 <rect x="494" y="317.685" width="18" height="10.3145" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="1.65"/>
+<rect x="494" y="316.168" width="18" height="1.51776" rx="0" fill="url(#shade)" stroke="#141413" stroke-width="1.65"/>
 </g>
 <g >
-<title>28 Nov · 171,745,485 tokens · Codex 0 · Claude Code 171,745,485 · Gemini CLI 0 · OpenCode 0</title>
+<title>28 Nov · 171,745,485 tokens · Codex 0 · Claude Code 171,745,485 · OpenCode 0</title>
 <rect x="522" y="317.352" width="18" height="10.6482" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="1.65"/>
 </g>
 <g >
-<title>29 Nov · 291,445,308 tokens · Codex 0 · Claude Code 291,445,308 · Gemini CLI 0 · OpenCode 0</title>
+<title>29 Nov · 291,445,308 tokens · Codex 0 · Claude Code 291,445,308 · OpenCode 0</title>
 <rect x="550" y="309.93" width="18" height="18.0696" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="1.65"/>
 </g>
 <g >
-<title>30 Nov · 351,973,434 tokens · Codex 0 · Claude Code 351,973,434 · Gemini CLI 0 · OpenCode 0</title>
+<title>30 Nov · 411,187,763 tokens · Codex 0 · Claude Code 351,973,434 · OpenCode 59,214,329</title>
 <rect x="578" y="306.178" width="18" height="21.8224" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="1.65"/>
+<rect x="578" y="302.506" width="18" height="3.67129" rx="0" fill="url(#shade)" stroke="#141413" stroke-width="1.65"/>
 </g>
 <g >
-<title>1 Dec · 212,112,000 tokens · Codex 0 · Claude Code 212,112,000 · Gemini CLI 0 · OpenCode 0</title>
+<title>1 Dec · 214,046,761 tokens · Codex 0 · Claude Code 212,112,000 · OpenCode 1,934,761</title>
 <rect x="606" y="314.849" width="18" height="13.1509" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="1.65"/>
+<rect x="606" y="313.749" width="18" height="1.1" rx="0" fill="url(#shade)" stroke="#141413" stroke-width="1.65"/>
 </g>
 <g >
-<title>2 Dec · 200,875,303 tokens · Codex 0 · Claude Code 200,875,303 · Gemini CLI 0 · OpenCode 0</title>
+<title>2 Dec · 200,875,303 tokens · Codex 0 · Claude Code 200,875,303 · OpenCode 0</title>
 <rect x="634" y="315.546" width="18" height="12.4543" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="1.65"/>
 </g>
 <g >
-<title>3 Dec · 246,658,581 tokens · Codex 0 · Claude Code 246,658,581 · Gemini CLI 0 · OpenCode 0</title>
+<title>3 Dec · 246,658,581 tokens · Codex 0 · Claude Code 246,658,581 · OpenCode 0</title>
 <rect x="662" y="312.707" width="18" height="15.2928" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="1.65"/>
 </g>
 <g >
-<title>4 Dec · 34,439,128 tokens · Codex 0 · Claude Code 34,439,128 · Gemini CLI 0 · OpenCode 0</title>
+<title>4 Dec · 34,439,128 tokens · Codex 0 · Claude Code 34,439,128 · OpenCode 0</title>
 <rect x="690" y="325.865" width="18" height="2.13523" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="1.65"/>
 </g>
 <g >
-<title>5 Dec · 64,468,801 tokens · Codex 0 · Claude Code 64,468,801 · Gemini CLI 0 · OpenCode 0</title>
+<title>5 Dec · 64,468,801 tokens · Codex 0 · Claude Code 64,468,801 · OpenCode 0</title>
 <rect x="718" y="324.003" width="18" height="3.99707" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="1.65"/>
 </g>
 <g >
-<title>6 Dec · 538,347,172 tokens · Codex 366,267,580 · Claude Code 172,079,592 · Gemini CLI 0 · OpenCode 0</title>
+<title>6 Dec · 538,347,172 tokens · Codex 366,267,580 · Claude Code 172,079,592 · OpenCode 0</title>
 <rect x="746" y="305.291" width="18" height="22.7086" rx="0" fill="#141413" stroke="#141413" stroke-width="1.65"/>
 <rect x="746" y="294.622" width="18" height="10.6689" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="1.65"/>
 </g>
 <g >
-<title>7 Dec · 1,340,851,909 tokens · Codex 1,266,515,713 · Claude Code 74,336,196 · Gemini CLI 0 · OpenCode 0</title>
+<title>7 Dec · 1,781,077,033 tokens · Codex 1,266,515,713 · Claude Code 74,336,196 · OpenCode 440,225,124</title>
 <rect x="774" y="249.476" width="18" height="78.524" rx="0" fill="#141413" stroke="#141413" stroke-width="1.65"/>
 <rect x="774" y="244.867" width="18" height="4.60884" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="1.65"/>
+<rect x="774" y="217.573" width="18" height="27.294" rx="0" fill="url(#shade)" stroke="#141413" stroke-width="1.65"/>
 </g>
 <g >
-<title>8 Dec · 1,461,394,289 tokens · Codex 1,139,688,976 · Claude Code 321,705,313 · Gemini CLI 0 · OpenCode 0</title>
+<title>8 Dec · 1,464,312,387 tokens · Codex 1,139,688,976 · Claude Code 321,705,313 · OpenCode 2,918,098</title>
 <rect x="802" y="257.339" width="18" height="70.6607" rx="0" fill="#141413" stroke="#141413" stroke-width="1.65"/>
 <rect x="802" y="237.394" width="18" height="19.9457" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="1.65"/>
+<rect x="802" y="236.294" width="18" height="1.1" rx="0" fill="url(#shade)" stroke="#141413" stroke-width="1.65"/>
 </g>
 <g >
-<title>9 Dec · 1,844,859,103 tokens · Codex 1,427,697,933 · Claude Code 417,161,170 · Gemini CLI 0 · OpenCode 0</title>
+<title>9 Dec · 1,844,859,103 tokens · Codex 1,427,697,933 · Claude Code 417,161,170 · OpenCode 0</title>
 <rect x="830" y="239.483" width="18" height="88.5173" rx="0" fill="#141413" stroke="#141413" stroke-width="1.65"/>
 <rect x="830" y="213.619" width="18" height="25.864" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="1.65"/>
 </g>
 <g >
-<title>10 Dec · 742,383,432 tokens · Codex 7,551,848 · Claude Code 734,831,584 · Gemini CLI 0 · OpenCode 0</title>
+<title>10 Dec · 742,383,432 tokens · Codex 7,551,848 · Claude Code 734,831,584 · OpenCode 0</title>
 <rect x="858" y="326.9" width="18" height="1.1" rx="0" fill="#141413" stroke="#141413" stroke-width="1.65"/>
 <rect x="858" y="281.34" width="18" height="45.5596" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="1.65"/>
 </g>
 <g >
-<title>11 Dec · 552,652,563 tokens · Codex 8,626,356 · Claude Code 544,026,207 · Gemini CLI 0 · OpenCode 0</title>
+<title>11 Dec · 552,652,563 tokens · Codex 8,626,356 · Claude Code 544,026,207 · OpenCode 0</title>
 <rect x="886" y="326.9" width="18" height="1.1" rx="0" fill="#141413" stroke="#141413" stroke-width="1.65"/>
 <rect x="886" y="293.17" width="18" height="33.7296" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="1.65"/>
 </g>
 <g >
-<title>12 Dec · 178,152,227 tokens · Codex 15,519,362 · Claude Code 162,632,865 · Gemini CLI 0 · OpenCode 0</title>
+<title>12 Dec · 183,615,098 tokens · Codex 16,312,561 · Claude Code 167,302,537 · OpenCode 0</title>
 <rect x="914" y="326.9" width="18" height="1.1" rx="0" fill="#141413" stroke="#141413" stroke-width="1.65"/>
-<rect x="914" y="316.817" width="18" height="10.0832" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="1.65"/>
+<rect x="914" y="316.527" width="18" height="10.3728" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="1.65"/>
 </g>
 <text x="111" y="356" fill="#141413" font-size="16" font-family="Menlo, Consolas, Liberation Mono, monospace" font-weight="400" text-anchor="middle" letter-spacing="0" >13 Nov</text>
 <text x="251" y="356" fill="#141413" font-size="16" font-family="Menlo, Consolas, Liberation Mono, monospace" font-weight="400" text-anchor="middle" letter-spacing="0" >18 Nov</text>
@@ -205,7 +214,7 @@
 <path d="M0 0v19h1v-1h1v-1h1v-1h1v-1h1v2h1v2h1v2h1v1h2v-1h2v-1h1v-1h-1v-2h-1v-2h-1v-2h5v-1h-1v-1h-1v-1h-1V9h-1V8h-1V7H9V6H8V5H7V4H6V3H5V2H4V1H3V0Z" fill="#141413" stroke="#fff" stroke-width="1" />
 </g>
 <text x="47" y="405" fill="#141413" font-size="18" font-family="Menlo, Consolas, Liberation Mono, monospace" font-weight="700" text-anchor="start" letter-spacing="0" >29/30 active days</text>
-<text x="332" y="405" fill="#141413" font-size="18" font-family="Menlo, Consolas, Liberation Mono, monospace" font-weight="700" text-anchor="start" letter-spacing="0" >97.0% cache reads</text>
+<text x="332" y="405" fill="#141413" font-size="18" font-family="Menlo, Consolas, Liberation Mono, monospace" font-weight="700" text-anchor="start" letter-spacing="0" >96.8% cache reads</text>
 <text x="638" y="405" fill="#141413" font-size="18" font-family="Menlo, Consolas, Liberation Mono, monospace" font-weight="700" text-anchor="start" letter-spacing="0" >Peak 1.84B on 9 Dec</text>
 <path d="M289 382v32M593 382v32M935 375v47M945 414l24 -24m-14 24 14 -14m-4 14 4 -4" fill="none" stroke="#141413" stroke-width="2" />
 </g>
