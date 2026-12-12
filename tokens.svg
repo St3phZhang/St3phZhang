@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="440" viewBox="0 0 1000 440" role="img" aria-labelledby="title description">
-<title id="title">Daily token usage · 13 Nov – 12 Dec 2026 · 14,279,126,068 tokens</title>
-<desc id="description">Codex 4,534,579,050 · Claude Code 7,248,066,259 · OpenCode 2,496,480,759. 29 active days. Cache reads 96.8%. Peak 1,844,859,103 on 9 Dec. Australia/Sydney, including the current day.</desc>
+<title id="title">Daily token usage · 13 Nov – 12 Dec 2026 · 14,284,759,298 tokens</title>
+<desc id="description">Codex 4,535,291,756 · Claude Code 7,252,986,783 · OpenCode 2,496,480,759. 29 active days. Cache reads 96.8%. Peak 1,844,859,103 on 9 Dec. Australia/Sydney, including the current day.</desc>
 <defs>
 <clipPath id="frame"><rect width="1000" height="440" rx="9"/></clipPath>
 <pattern width="4" height="4" id="dither" patternUnits="userSpaceOnUse"><rect width="4" height="4" fill="#fff"/><path d="M0 0h2v2H0zM2 2h2v2H2z" fill="#141413"/></pattern>
@@ -48,7 +48,7 @@
 <path d="M466 83v99" fill="none" stroke="#141413" stroke-width="2" />
 <rect x="518" y="89" width="17" height="17" rx="0" fill="#141413" stroke="#141413" stroke-width="2"/>
 <text x="549" y="104" fill="#141413" font-size="19" font-family="Menlo, Consolas, Liberation Mono, monospace" font-weight="700" text-anchor="start" letter-spacing="0" >Codex</text>
-<text x="912" y="104" fill="#141413" font-size="19" font-family="Menlo, Consolas, Liberation Mono, monospace" font-weight="700" text-anchor="end" letter-spacing="0" >4.53B</text>
+<text x="912" y="104" fill="#141413" font-size="19" font-family="Menlo, Consolas, Liberation Mono, monospace" font-weight="700" text-anchor="end" letter-spacing="0" >4.54B</text>
 <rect x="518" y="124" width="17" height="17" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="2"/>
 <text x="549" y="139" fill="#141413" font-size="19" font-family="Menlo, Consolas, Liberation Mono, monospace" font-weight="700" text-anchor="start" letter-spacing="0" >Claude Code</text>
 <text x="912" y="139" fill="#141413" font-size="19" font-family="Menlo, Consolas, Liberation Mono, monospace" font-weight="700" text-anchor="end" letter-spacing="0" >7.25B</text>
@@ -199,9 +199,9 @@
 <rect x="886" y="293.17" width="18" height="33.7296" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="1.65"/>
 </g>
 <g >
-<title>12 Dec · 183,615,098 tokens · Codex 16,312,561 · Claude Code 167,302,537 · OpenCode 0</title>
+<title>12 Dec · 189,248,328 tokens · Codex 17,025,267 · Claude Code 172,223,061 · OpenCode 0</title>
 <rect x="914" y="326.9" width="18" height="1.1" rx="0" fill="#141413" stroke="#141413" stroke-width="1.65"/>
-<rect x="914" y="316.527" width="18" height="10.3728" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="1.65"/>
+<rect x="914" y="316.222" width="18" height="10.6778" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="1.65"/>
 </g>
 <text x="111" y="356" fill="#141413" font-size="16" font-family="Menlo, Consolas, Liberation Mono, monospace" font-weight="400" text-anchor="middle" letter-spacing="0" >13 Nov</text>
 <text x="251" y="356" fill="#141413" font-size="16" font-family="Menlo, Consolas, Liberation Mono, monospace" font-weight="400" text-anchor="middle" letter-spacing="0" >18 Nov</text>
