@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="440" viewBox="0 0 1000 440" role="img" aria-labelledby="title description">
-<title id="title">Daily token usage · 26 Nov – 25 Dec 2026 · 13,084,483,199 tokens</title>
-<desc id="description">Codex 4,687,809,984 · Claude Code 7,807,266,029 · OpenCode 589,407,186. 30 active days. Cache reads 96.4%. Peak 1,880,971,994 on 24 Dec. Australia/Sydney, including the current day.</desc>
+<title id="title">Daily token usage · 27 Nov – 26 Dec 2026 · 13,843,752,815 tokens</title>
+<desc id="description">Codex 5,062,454,952 · Claude Code 8,193,586,540 · OpenCode 587,711,323. 30 active days. Cache reads 96.3%. Peak 1,880,971,994 on 24 Dec. Australia/Sydney, including the current day.</desc>
 <defs>
 <clipPath id="frame"><rect width="1000" height="440" rx="9"/></clipPath>
 <pattern width="4" height="4" id="dither" patternUnits="userSpaceOnUse"><rect width="4" height="4" fill="#fff"/><path d="M0 0h2v2H0zM2 2h2v2H2z" fill="#141413"/></pattern>
@@ -42,19 +42,19 @@
 <rect x="3" y="22.1" width="4" height="0.68" rx="0" fill="#945285" />
 <rect x="3" y="22.75" width="4" height="0.68" rx="0" fill="#368aca" />
 </g>
-<path d="M2 0h1v1h-1zM3 0h1v1h-1zM1 1h1v1h-1zM2 1h1v1h-1zM3 1h1v1h-1zM0 2h1v1h-1zM1 2h1v1h-1zM2 2h1v1h-1zM3 2h1v1h-1zM2 3h1v1h-1zM3 3h1v1h-1zM2 4h1v1h-1zM3 4h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM2 6h1v1h-1zM3 6h1v1h-1zM2 7h1v1h-1zM3 7h1v1h-1zM2 8h1v1h-1zM3 8h1v1h-1zM0 9h1v1h-1zM1 9h1v1h-1zM2 9h1v1h-1zM3 9h1v1h-1zM4 9h1v1h-1zM7 0h1v1h-1zM8 0h1v1h-1zM9 0h1v1h-1zM10 0h1v1h-1zM6 1h1v1h-1zM7 1h1v1h-1zM10 1h1v1h-1zM11 1h1v1h-1zM10 2h1v1h-1zM11 2h1v1h-1zM10 3h1v1h-1zM11 3h1v1h-1zM8 4h1v1h-1zM9 4h1v1h-1zM10 4h1v1h-1zM10 5h1v1h-1zM11 5h1v1h-1zM10 6h1v1h-1zM11 6h1v1h-1zM10 7h1v1h-1zM11 7h1v1h-1zM6 8h1v1h-1zM7 8h1v1h-1zM10 8h1v1h-1zM11 8h1v1h-1zM7 9h1v1h-1zM8 9h1v1h-1zM9 9h1v1h-1zM10 9h1v1h-1zM13 8h1v1h-1zM14 8h1v1h-1zM13 9h1v1h-1zM14 9h1v1h-1zM18 0h1v1h-1zM19 0h1v1h-1zM20 0h1v1h-1zM17 1h1v1h-1zM18 1h1v1h-1zM20 1h1v1h-1zM21 1h1v1h-1zM16 2h1v1h-1zM17 2h1v1h-1zM21 2h1v1h-1zM16 3h1v1h-1zM17 3h1v1h-1zM21 3h1v1h-1zM16 4h1v1h-1zM17 4h1v1h-1zM21 4h1v1h-1zM16 5h1v1h-1zM17 5h1v1h-1zM21 5h1v1h-1zM16 6h1v1h-1zM17 6h1v1h-1zM21 6h1v1h-1zM16 7h1v1h-1zM17 7h1v1h-1zM21 7h1v1h-1zM17 8h1v1h-1zM18 8h1v1h-1zM20 8h1v1h-1zM21 8h1v1h-1zM18 9h1v1h-1zM19 9h1v1h-1zM20 9h1v1h-1zM24 0h1v1h-1zM25 0h1v1h-1zM26 0h1v1h-1zM27 0h1v1h-1zM23 1h1v1h-1zM24 1h1v1h-1zM27 1h1v1h-1zM28 1h1v1h-1zM23 2h1v1h-1zM24 2h1v1h-1zM27 2h1v1h-1zM28 2h1v1h-1zM23 3h1v1h-1zM24 3h1v1h-1zM27 3h1v1h-1zM28 3h1v1h-1zM24 4h1v1h-1zM25 4h1v1h-1zM26 4h1v1h-1zM27 4h1v1h-1zM23 5h1v1h-1zM24 5h1v1h-1zM27 5h1v1h-1zM28 5h1v1h-1zM23 6h1v1h-1zM24 6h1v1h-1zM27 6h1v1h-1zM28 6h1v1h-1zM23 7h1v1h-1zM24 7h1v1h-1zM27 7h1v1h-1zM28 7h1v1h-1zM23 8h1v1h-1zM24 8h1v1h-1zM27 8h1v1h-1zM28 8h1v1h-1zM24 9h1v1h-1zM25 9h1v1h-1zM26 9h1v1h-1zM27 9h1v1h-1zM30 0h1v1h-1zM31 0h1v1h-1zM32 0h1v1h-1zM33 0h1v1h-1zM34 0h1v1h-1zM30 1h1v1h-1zM31 1h1v1h-1zM34 1h1v1h-1zM35 1h1v1h-1zM30 2h1v1h-1zM31 2h1v1h-1zM34 2h1v1h-1zM35 2h1v1h-1zM30 3h1v1h-1zM31 3h1v1h-1zM34 3h1v1h-1zM35 3h1v1h-1zM30 4h1v1h-1zM31 4h1v1h-1zM32 4h1v1h-1zM33 4h1v1h-1zM34 4h1v1h-1zM30 5h1v1h-1zM31 5h1v1h-1zM34 5h1v1h-1zM35 5h1v1h-1zM30 6h1v1h-1zM31 6h1v1h-1zM34 6h1v1h-1zM35 6h1v1h-1zM30 7h1v1h-1zM31 7h1v1h-1zM34 7h1v1h-1zM35 7h1v1h-1zM30 8h1v1h-1zM31 8h1v1h-1zM34 8h1v1h-1zM35 8h1v1h-1zM30 9h1v1h-1zM31 9h1v1h-1zM32 9h1v1h-1zM33 9h1v1h-1zM34 9h1v1h-1z" fill="#141413" stroke="none" stroke-width="1" transform="translate(163 95) scale(4.642857142857143)"/>
-<path d="M1 2h1v1h-1zM2 2h1v1h-1zM0 3h1v1h-1zM1 3h1v1h-1zM2 3h1v1h-1zM3 3h1v1h-1zM4 3h1v1h-1zM1 4h1v1h-1zM2 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM1 6h1v1h-1zM2 6h1v1h-1zM1 7h1v1h-1zM2 7h1v1h-1zM1 8h1v1h-1zM2 8h1v1h-1zM2 9h1v1h-1zM3 9h1v1h-1zM4 9h1v1h-1zM7 3h1v1h-1zM8 3h1v1h-1zM9 3h1v1h-1zM10 3h1v1h-1zM6 4h1v1h-1zM7 4h1v1h-1zM10 4h1v1h-1zM11 4h1v1h-1zM6 5h1v1h-1zM7 5h1v1h-1zM10 5h1v1h-1zM11 5h1v1h-1zM6 6h1v1h-1zM7 6h1v1h-1zM10 6h1v1h-1zM11 6h1v1h-1zM6 7h1v1h-1zM7 7h1v1h-1zM10 7h1v1h-1zM11 7h1v1h-1zM6 8h1v1h-1zM7 8h1v1h-1zM10 8h1v1h-1zM11 8h1v1h-1zM7 9h1v1h-1zM8 9h1v1h-1zM9 9h1v1h-1zM10 9h1v1h-1zM13 0h1v1h-1zM14 0h1v1h-1zM13 1h1v1h-1zM14 1h1v1h-1zM13 2h1v1h-1zM14 2h1v1h-1zM13 3h1v1h-1zM14 3h1v1h-1zM17 3h1v1h-1zM18 3h1v1h-1zM13 4h1v1h-1zM14 4h1v1h-1zM16 4h1v1h-1zM17 4h1v1h-1zM13 5h1v1h-1zM14 5h1v1h-1zM15 5h1v1h-1zM16 5h1v1h-1zM13 6h1v1h-1zM14 6h1v1h-1zM15 6h1v1h-1zM13 7h1v1h-1zM14 7h1v1h-1zM15 7h1v1h-1zM16 7h1v1h-1zM13 8h1v1h-1zM14 8h1v1h-1zM16 8h1v1h-1zM17 8h1v1h-1zM13 9h1v1h-1zM14 9h1v1h-1zM17 9h1v1h-1zM18 9h1v1h-1zM21 3h1v1h-1zM22 3h1v1h-1zM23 3h1v1h-1zM24 3h1v1h-1zM20 4h1v1h-1zM21 4h1v1h-1zM24 4h1v1h-1zM25 4h1v1h-1zM20 5h1v1h-1zM21 5h1v1h-1zM24 5h1v1h-1zM25 5h1v1h-1zM20 6h1v1h-1zM21 6h1v1h-1zM22 6h1v1h-1zM23 6h1v1h-1zM24 6h1v1h-1zM25 6h1v1h-1zM20 7h1v1h-1zM21 7h1v1h-1zM20 8h1v1h-1zM21 8h1v1h-1zM25 8h1v1h-1zM21 9h1v1h-1zM22 9h1v1h-1zM23 9h1v1h-1zM24 9h1v1h-1zM27 3h1v1h-1zM28 3h1v1h-1zM29 3h1v1h-1zM30 3h1v1h-1zM31 3h1v1h-1zM27 4h1v1h-1zM28 4h1v1h-1zM31 4h1v1h-1zM32 4h1v1h-1zM27 5h1v1h-1zM28 5h1v1h-1zM31 5h1v1h-1zM32 5h1v1h-1zM27 6h1v1h-1zM28 6h1v1h-1zM31 6h1v1h-1zM32 6h1v1h-1zM27 7h1v1h-1zM28 7h1v1h-1zM31 7h1v1h-1zM32 7h1v1h-1zM27 8h1v1h-1zM28 8h1v1h-1zM31 8h1v1h-1zM32 8h1v1h-1zM27 9h1v1h-1zM28 9h1v1h-1zM31 9h1v1h-1zM32 9h1v1h-1zM35 3h1v1h-1zM36 3h1v1h-1zM37 3h1v1h-1zM38 3h1v1h-1zM39 3h1v1h-1zM34 4h1v1h-1zM35 4h1v1h-1zM34 5h1v1h-1zM35 5h1v1h-1zM35 6h1v1h-1zM36 6h1v1h-1zM37 6h1v1h-1zM38 6h1v1h-1zM38 7h1v1h-1zM39 7h1v1h-1zM38 8h1v1h-1zM39 8h1v1h-1zM34 9h1v1h-1zM35 9h1v1h-1zM36 9h1v1h-1zM37 9h1v1h-1zM38 9h1v1h-1z" fill="#141413" stroke="none" stroke-width="1" transform="translate(344.14285714285717 125) scale(2)"/>
-<text x="163" y="174" fill="#141413" font-size="19" font-family="Menlo, Consolas, Liberation Mono, monospace" font-weight="700" text-anchor="start" letter-spacing="0" >26 Nov – 25 Dec 2026</text>
+<path d="M2 0h1v1h-1zM3 0h1v1h-1zM1 1h1v1h-1zM2 1h1v1h-1zM3 1h1v1h-1zM0 2h1v1h-1zM1 2h1v1h-1zM2 2h1v1h-1zM3 2h1v1h-1zM2 3h1v1h-1zM3 3h1v1h-1zM2 4h1v1h-1zM3 4h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM2 6h1v1h-1zM3 6h1v1h-1zM2 7h1v1h-1zM3 7h1v1h-1zM2 8h1v1h-1zM3 8h1v1h-1zM0 9h1v1h-1zM1 9h1v1h-1zM2 9h1v1h-1zM3 9h1v1h-1zM4 9h1v1h-1zM7 0h1v1h-1zM8 0h1v1h-1zM9 0h1v1h-1zM10 0h1v1h-1zM6 1h1v1h-1zM7 1h1v1h-1zM10 1h1v1h-1zM11 1h1v1h-1zM10 2h1v1h-1zM11 2h1v1h-1zM10 3h1v1h-1zM11 3h1v1h-1zM8 4h1v1h-1zM9 4h1v1h-1zM10 4h1v1h-1zM10 5h1v1h-1zM11 5h1v1h-1zM10 6h1v1h-1zM11 6h1v1h-1zM10 7h1v1h-1zM11 7h1v1h-1zM6 8h1v1h-1zM7 8h1v1h-1zM10 8h1v1h-1zM11 8h1v1h-1zM7 9h1v1h-1zM8 9h1v1h-1zM9 9h1v1h-1zM10 9h1v1h-1zM13 8h1v1h-1zM14 8h1v1h-1zM13 9h1v1h-1zM14 9h1v1h-1zM17 0h1v1h-1zM18 0h1v1h-1zM19 0h1v1h-1zM20 0h1v1h-1zM16 1h1v1h-1zM17 1h1v1h-1zM20 1h1v1h-1zM21 1h1v1h-1zM16 2h1v1h-1zM17 2h1v1h-1zM20 2h1v1h-1zM21 2h1v1h-1zM16 3h1v1h-1zM17 3h1v1h-1zM20 3h1v1h-1zM21 3h1v1h-1zM17 4h1v1h-1zM18 4h1v1h-1zM19 4h1v1h-1zM20 4h1v1h-1zM16 5h1v1h-1zM17 5h1v1h-1zM20 5h1v1h-1zM21 5h1v1h-1zM16 6h1v1h-1zM17 6h1v1h-1zM20 6h1v1h-1zM21 6h1v1h-1zM16 7h1v1h-1zM17 7h1v1h-1zM20 7h1v1h-1zM21 7h1v1h-1zM16 8h1v1h-1zM17 8h1v1h-1zM20 8h1v1h-1zM21 8h1v1h-1zM17 9h1v1h-1zM18 9h1v1h-1zM19 9h1v1h-1zM20 9h1v1h-1zM27 0h1v1h-1zM28 0h1v1h-1zM26 1h1v1h-1zM27 1h1v1h-1zM28 1h1v1h-1zM25 2h1v1h-1zM26 2h1v1h-1zM27 2h1v1h-1zM28 2h1v1h-1zM24 3h1v1h-1zM25 3h1v1h-1zM27 3h1v1h-1zM28 3h1v1h-1zM24 4h1v1h-1zM25 4h1v1h-1zM27 4h1v1h-1zM28 4h1v1h-1zM23 5h1v1h-1zM24 5h1v1h-1zM27 5h1v1h-1zM28 5h1v1h-1zM23 6h1v1h-1zM24 6h1v1h-1zM27 6h1v1h-1zM28 6h1v1h-1zM23 7h1v1h-1zM24 7h1v1h-1zM25 7h1v1h-1zM26 7h1v1h-1zM27 7h1v1h-1zM28 7h1v1h-1zM29 7h1v1h-1zM27 8h1v1h-1zM28 8h1v1h-1zM27 9h1v1h-1zM28 9h1v1h-1zM31 0h1v1h-1zM32 0h1v1h-1zM33 0h1v1h-1zM34 0h1v1h-1zM35 0h1v1h-1zM31 1h1v1h-1zM32 1h1v1h-1zM35 1h1v1h-1zM36 1h1v1h-1zM31 2h1v1h-1zM32 2h1v1h-1zM35 2h1v1h-1zM36 2h1v1h-1zM31 3h1v1h-1zM32 3h1v1h-1zM35 3h1v1h-1zM36 3h1v1h-1zM31 4h1v1h-1zM32 4h1v1h-1zM33 4h1v1h-1zM34 4h1v1h-1zM35 4h1v1h-1zM31 5h1v1h-1zM32 5h1v1h-1zM35 5h1v1h-1zM36 5h1v1h-1zM31 6h1v1h-1zM32 6h1v1h-1zM35 6h1v1h-1zM36 6h1v1h-1zM31 7h1v1h-1zM32 7h1v1h-1zM35 7h1v1h-1zM36 7h1v1h-1zM31 8h1v1h-1zM32 8h1v1h-1zM35 8h1v1h-1zM36 8h1v1h-1zM31 9h1v1h-1zM32 9h1v1h-1zM33 9h1v1h-1zM34 9h1v1h-1zM35 9h1v1h-1z" fill="#141413" stroke="none" stroke-width="1" transform="translate(163 95) scale(4.642857142857143)"/>
+<path d="M1 2h1v1h-1zM2 2h1v1h-1zM0 3h1v1h-1zM1 3h1v1h-1zM2 3h1v1h-1zM3 3h1v1h-1zM4 3h1v1h-1zM1 4h1v1h-1zM2 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM1 6h1v1h-1zM2 6h1v1h-1zM1 7h1v1h-1zM2 7h1v1h-1zM1 8h1v1h-1zM2 8h1v1h-1zM2 9h1v1h-1zM3 9h1v1h-1zM4 9h1v1h-1zM7 3h1v1h-1zM8 3h1v1h-1zM9 3h1v1h-1zM10 3h1v1h-1zM6 4h1v1h-1zM7 4h1v1h-1zM10 4h1v1h-1zM11 4h1v1h-1zM6 5h1v1h-1zM7 5h1v1h-1zM10 5h1v1h-1zM11 5h1v1h-1zM6 6h1v1h-1zM7 6h1v1h-1zM10 6h1v1h-1zM11 6h1v1h-1zM6 7h1v1h-1zM7 7h1v1h-1zM10 7h1v1h-1zM11 7h1v1h-1zM6 8h1v1h-1zM7 8h1v1h-1zM10 8h1v1h-1zM11 8h1v1h-1zM7 9h1v1h-1zM8 9h1v1h-1zM9 9h1v1h-1zM10 9h1v1h-1zM13 0h1v1h-1zM14 0h1v1h-1zM13 1h1v1h-1zM14 1h1v1h-1zM13 2h1v1h-1zM14 2h1v1h-1zM13 3h1v1h-1zM14 3h1v1h-1zM17 3h1v1h-1zM18 3h1v1h-1zM13 4h1v1h-1zM14 4h1v1h-1zM16 4h1v1h-1zM17 4h1v1h-1zM13 5h1v1h-1zM14 5h1v1h-1zM15 5h1v1h-1zM16 5h1v1h-1zM13 6h1v1h-1zM14 6h1v1h-1zM15 6h1v1h-1zM13 7h1v1h-1zM14 7h1v1h-1zM15 7h1v1h-1zM16 7h1v1h-1zM13 8h1v1h-1zM14 8h1v1h-1zM16 8h1v1h-1zM17 8h1v1h-1zM13 9h1v1h-1zM14 9h1v1h-1zM17 9h1v1h-1zM18 9h1v1h-1zM21 3h1v1h-1zM22 3h1v1h-1zM23 3h1v1h-1zM24 3h1v1h-1zM20 4h1v1h-1zM21 4h1v1h-1zM24 4h1v1h-1zM25 4h1v1h-1zM20 5h1v1h-1zM21 5h1v1h-1zM24 5h1v1h-1zM25 5h1v1h-1zM20 6h1v1h-1zM21 6h1v1h-1zM22 6h1v1h-1zM23 6h1v1h-1zM24 6h1v1h-1zM25 6h1v1h-1zM20 7h1v1h-1zM21 7h1v1h-1zM20 8h1v1h-1zM21 8h1v1h-1zM25 8h1v1h-1zM21 9h1v1h-1zM22 9h1v1h-1zM23 9h1v1h-1zM24 9h1v1h-1zM27 3h1v1h-1zM28 3h1v1h-1zM29 3h1v1h-1zM30 3h1v1h-1zM31 3h1v1h-1zM27 4h1v1h-1zM28 4h1v1h-1zM31 4h1v1h-1zM32 4h1v1h-1zM27 5h1v1h-1zM28 5h1v1h-1zM31 5h1v1h-1zM32 5h1v1h-1zM27 6h1v1h-1zM28 6h1v1h-1zM31 6h1v1h-1zM32 6h1v1h-1zM27 7h1v1h-1zM28 7h1v1h-1zM31 7h1v1h-1zM32 7h1v1h-1zM27 8h1v1h-1zM28 8h1v1h-1zM31 8h1v1h-1zM32 8h1v1h-1zM27 9h1v1h-1zM28 9h1v1h-1zM31 9h1v1h-1zM32 9h1v1h-1zM35 3h1v1h-1zM36 3h1v1h-1zM37 3h1v1h-1zM38 3h1v1h-1zM39 3h1v1h-1zM34 4h1v1h-1zM35 4h1v1h-1zM34 5h1v1h-1zM35 5h1v1h-1zM35 6h1v1h-1zM36 6h1v1h-1zM37 6h1v1h-1zM38 6h1v1h-1zM38 7h1v1h-1zM39 7h1v1h-1zM38 8h1v1h-1zM39 8h1v1h-1zM34 9h1v1h-1zM35 9h1v1h-1zM36 9h1v1h-1zM37 9h1v1h-1zM38 9h1v1h-1z" fill="#141413" stroke="none" stroke-width="1" transform="translate(348.78571428571433 125) scale(2)"/>
+<text x="163" y="174" fill="#141413" font-size="19" font-family="Menlo, Consolas, Liberation Mono, monospace" font-weight="700" text-anchor="start" letter-spacing="0" >27 Nov – 26 Dec 2026</text>
 <path d="M466 83v99" fill="none" stroke="#141413" stroke-width="2" />
 <rect x="518" y="89" width="17" height="17" rx="0" fill="#141413" stroke="#141413" stroke-width="2"/>
 <text x="549" y="104" fill="#141413" font-size="19" font-family="Menlo, Consolas, Liberation Mono, monospace" font-weight="700" text-anchor="start" letter-spacing="0" >Codex</text>
-<text x="912" y="104" fill="#141413" font-size="19" font-family="Menlo, Consolas, Liberation Mono, monospace" font-weight="700" text-anchor="end" letter-spacing="0" >4.69B</text>
+<text x="912" y="104" fill="#141413" font-size="19" font-family="Menlo, Consolas, Liberation Mono, monospace" font-weight="700" text-anchor="end" letter-spacing="0" >5.06B</text>
 <rect x="518" y="124" width="17" height="17" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="2"/>
 <text x="549" y="139" fill="#141413" font-size="19" font-family="Menlo, Consolas, Liberation Mono, monospace" font-weight="700" text-anchor="start" letter-spacing="0" >Claude Code</text>
-<text x="912" y="139" fill="#141413" font-size="19" font-family="Menlo, Consolas, Liberation Mono, monospace" font-weight="700" text-anchor="end" letter-spacing="0" >7.81B</text>
+<text x="912" y="139" fill="#141413" font-size="19" font-family="Menlo, Consolas, Liberation Mono, monospace" font-weight="700" text-anchor="end" letter-spacing="0" >8.19B</text>
 <rect x="518" y="159" width="17" height="17" rx="0" fill="url(#shade)" stroke="#141413" stroke-width="2"/>
 <text x="549" y="174" fill="#141413" font-size="19" font-family="Menlo, Consolas, Liberation Mono, monospace" font-weight="700" text-anchor="start" letter-spacing="0" >OpenCode</text>
-<text x="912" y="174" fill="#141413" font-size="19" font-family="Menlo, Consolas, Liberation Mono, monospace" font-weight="700" text-anchor="end" letter-spacing="0" >589.41M</text>
+<text x="912" y="174" fill="#141413" font-size="19" font-family="Menlo, Consolas, Liberation Mono, monospace" font-weight="700" text-anchor="end" letter-spacing="0" >587.71M</text>
 <path d="M92 328.0H942" fill="none" stroke="#141413" stroke-width="2" />
 <text x="82" y="333" fill="#141413" font-size="16" font-family="Menlo, Consolas, Liberation Mono, monospace" font-weight="400" text-anchor="end" letter-spacing="0" >0</text>
 <path d="M92 266.0H942" fill="none" stroke="#141413" stroke-width="1" stroke-dasharray="3 5"/>
@@ -62,161 +62,161 @@
 <path d="M92 204.0H942" fill="none" stroke="#141413" stroke-width="1" stroke-dasharray="3 5"/>
 <text x="82" y="209" fill="#141413" font-size="16" font-family="Menlo, Consolas, Liberation Mono, monospace" font-weight="400" text-anchor="end" letter-spacing="0" >2B</text>
 <g >
-<title>26 Nov · 204,876,917 tokens · Codex 0 · Claude Code 203,181,054 · OpenCode 1,695,863</title>
-<rect x="102" y="315.403" width="18" height="12.5972" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="1.65"/>
-<rect x="102" y="314.303" width="18" height="1.1" rx="0" fill="url(#shade)" stroke="#141413" stroke-width="1.65"/>
-</g>
-<g >
 <title>27 Nov · 190,843,294 tokens · Codex 0 · Claude Code 166,363,338 · OpenCode 24,479,956</title>
-<rect x="130" y="317.685" width="18" height="10.3145" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="1.65"/>
-<rect x="130" y="316.168" width="18" height="1.51776" rx="0" fill="url(#shade)" stroke="#141413" stroke-width="1.65"/>
+<rect x="102" y="317.685" width="18" height="10.3145" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="1.65"/>
+<rect x="102" y="316.168" width="18" height="1.51776" rx="0" fill="url(#shade)" stroke="#141413" stroke-width="1.65"/>
 </g>
 <g >
 <title>28 Nov · 171,745,485 tokens · Codex 0 · Claude Code 171,745,485 · OpenCode 0</title>
-<rect x="158" y="317.352" width="18" height="10.6482" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="1.65"/>
+<rect x="130" y="317.352" width="18" height="10.6482" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="1.65"/>
 </g>
 <g >
 <title>29 Nov · 291,445,308 tokens · Codex 0 · Claude Code 291,445,308 · OpenCode 0</title>
-<rect x="186" y="309.93" width="18" height="18.0696" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="1.65"/>
+<rect x="158" y="309.93" width="18" height="18.0696" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="1.65"/>
 </g>
 <g >
 <title>30 Nov · 411,187,763 tokens · Codex 0 · Claude Code 351,973,434 · OpenCode 59,214,329</title>
-<rect x="214" y="306.178" width="18" height="21.8224" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="1.65"/>
-<rect x="214" y="302.506" width="18" height="3.67129" rx="0" fill="url(#shade)" stroke="#141413" stroke-width="1.65"/>
+<rect x="186" y="306.178" width="18" height="21.8224" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="1.65"/>
+<rect x="186" y="302.506" width="18" height="3.67129" rx="0" fill="url(#shade)" stroke="#141413" stroke-width="1.65"/>
 </g>
 <g >
 <title>1 Dec · 214,046,761 tokens · Codex 0 · Claude Code 212,112,000 · OpenCode 1,934,761</title>
-<rect x="242" y="314.849" width="18" height="13.1509" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="1.65"/>
-<rect x="242" y="313.749" width="18" height="1.1" rx="0" fill="url(#shade)" stroke="#141413" stroke-width="1.65"/>
+<rect x="214" y="314.849" width="18" height="13.1509" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="1.65"/>
+<rect x="214" y="313.749" width="18" height="1.1" rx="0" fill="url(#shade)" stroke="#141413" stroke-width="1.65"/>
 </g>
 <g >
 <title>2 Dec · 200,875,303 tokens · Codex 0 · Claude Code 200,875,303 · OpenCode 0</title>
-<rect x="270" y="315.546" width="18" height="12.4543" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="1.65"/>
+<rect x="242" y="315.546" width="18" height="12.4543" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="1.65"/>
 </g>
 <g >
 <title>3 Dec · 246,658,581 tokens · Codex 0 · Claude Code 246,658,581 · OpenCode 0</title>
-<rect x="298" y="312.707" width="18" height="15.2928" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="1.65"/>
+<rect x="270" y="312.707" width="18" height="15.2928" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="1.65"/>
 </g>
 <g >
 <title>4 Dec · 34,439,128 tokens · Codex 0 · Claude Code 34,439,128 · OpenCode 0</title>
-<rect x="326" y="325.865" width="18" height="2.13523" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="1.65"/>
+<rect x="298" y="325.865" width="18" height="2.13523" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="1.65"/>
 </g>
 <g >
 <title>5 Dec · 64,468,801 tokens · Codex 0 · Claude Code 64,468,801 · OpenCode 0</title>
-<rect x="354" y="324.003" width="18" height="3.99707" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="1.65"/>
+<rect x="326" y="324.003" width="18" height="3.99707" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="1.65"/>
 </g>
 <g >
 <title>6 Dec · 172,079,592 tokens · Codex 0 · Claude Code 172,079,592 · OpenCode 0</title>
-<rect x="382" y="317.331" width="18" height="10.6689" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="1.65"/>
+<rect x="354" y="317.331" width="18" height="10.6689" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="1.65"/>
 </g>
 <g >
 <title>7 Dec · 514,561,320 tokens · Codex 0 · Claude Code 74,336,196 · OpenCode 440,225,124</title>
-<rect x="410" y="323.391" width="18" height="4.60884" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="1.65"/>
-<rect x="410" y="296.097" width="18" height="27.294" rx="0" fill="url(#shade)" stroke="#141413" stroke-width="1.65"/>
+<rect x="382" y="323.391" width="18" height="4.60884" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="1.65"/>
+<rect x="382" y="296.097" width="18" height="27.294" rx="0" fill="url(#shade)" stroke="#141413" stroke-width="1.65"/>
 </g>
 <g >
 <title>8 Dec · 324,623,411 tokens · Codex 0 · Claude Code 321,705,313 · OpenCode 2,918,098</title>
-<rect x="438" y="308.054" width="18" height="19.9457" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="1.65"/>
-<rect x="438" y="306.954" width="18" height="1.1" rx="0" fill="url(#shade)" stroke="#141413" stroke-width="1.65"/>
+<rect x="410" y="308.054" width="18" height="19.9457" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="1.65"/>
+<rect x="410" y="306.954" width="18" height="1.1" rx="0" fill="url(#shade)" stroke="#141413" stroke-width="1.65"/>
 </g>
 <g >
 <title>9 Dec · 417,161,170 tokens · Codex 0 · Claude Code 417,161,170 · OpenCode 0</title>
-<rect x="466" y="302.136" width="18" height="25.864" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="1.65"/>
+<rect x="438" y="302.136" width="18" height="25.864" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="1.65"/>
 </g>
 <g >
 <title>10 Dec · 734,831,584 tokens · Codex 0 · Claude Code 734,831,584 · OpenCode 0</title>
-<rect x="494" y="282.44" width="18" height="45.5596" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="1.65"/>
+<rect x="466" y="282.44" width="18" height="45.5596" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="1.65"/>
 </g>
 <g >
 <title>11 Dec · 546,699,317 tokens · Codex 2,673,110 · Claude Code 544,026,207 · OpenCode 0</title>
-<rect x="522" y="326.9" width="18" height="1.1" rx="0" fill="#141413" stroke="#141413" stroke-width="1.65"/>
-<rect x="522" y="293.17" width="18" height="33.7296" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="1.65"/>
+<rect x="494" y="326.9" width="18" height="1.1" rx="0" fill="#141413" stroke="#141413" stroke-width="1.65"/>
+<rect x="494" y="293.17" width="18" height="33.7296" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="1.65"/>
 </g>
 <g >
 <title>12 Dec · 571,474,546 tokens · Codex 2,216,096 · Claude Code 569,258,450 · OpenCode 0</title>
-<rect x="550" y="326.9" width="18" height="1.1" rx="0" fill="#141413" stroke="#141413" stroke-width="1.65"/>
-<rect x="550" y="291.606" width="18" height="35.294" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="1.65"/>
+<rect x="522" y="326.9" width="18" height="1.1" rx="0" fill="#141413" stroke="#141413" stroke-width="1.65"/>
+<rect x="522" y="291.606" width="18" height="35.294" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="1.65"/>
 </g>
 <g >
 <title>13 Dec · 813,059,316 tokens · Codex 0 · Claude Code 813,059,316 · OpenCode 0</title>
-<rect x="578" y="277.59" width="18" height="50.4097" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="1.65"/>
+<rect x="550" y="277.59" width="18" height="50.4097" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="1.65"/>
 </g>
 <g >
 <title>14 Dec · 307,606,796 tokens · Codex 99,897,274 · Claude Code 184,526,498 · OpenCode 23,183,024</title>
-<rect x="606" y="321.806" width="18" height="6.19363" rx="0" fill="#141413" stroke="#141413" stroke-width="1.65"/>
-<rect x="606" y="310.366" width="18" height="11.4406" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="1.65"/>
-<rect x="606" y="308.928" width="18" height="1.43735" rx="0" fill="url(#shade)" stroke="#141413" stroke-width="1.65"/>
+<rect x="578" y="321.806" width="18" height="6.19363" rx="0" fill="#141413" stroke="#141413" stroke-width="1.65"/>
+<rect x="578" y="310.366" width="18" height="11.4406" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="1.65"/>
+<rect x="578" y="308.928" width="18" height="1.43735" rx="0" fill="url(#shade)" stroke="#141413" stroke-width="1.65"/>
 </g>
 <g >
 <title>15 Dec · 285,984,562 tokens · Codex 31,612,108 · Claude Code 254,372,454 · OpenCode 0</title>
-<rect x="634" y="326.04" width="18" height="1.95995" rx="0" fill="#141413" stroke="#141413" stroke-width="1.65"/>
-<rect x="634" y="310.269" width="18" height="15.7711" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="1.65"/>
+<rect x="606" y="326.04" width="18" height="1.95995" rx="0" fill="#141413" stroke="#141413" stroke-width="1.65"/>
+<rect x="606" y="310.269" width="18" height="15.7711" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="1.65"/>
 </g>
 <g >
 <title>16 Dec · 362,492,866 tokens · Codex 200,791,821 · Claude Code 161,701,045 · OpenCode 0</title>
-<rect x="662" y="315.551" width="18" height="12.4491" rx="0" fill="#141413" stroke="#141413" stroke-width="1.65"/>
-<rect x="662" y="305.525" width="18" height="10.0255" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="1.65"/>
+<rect x="634" y="315.551" width="18" height="12.4491" rx="0" fill="#141413" stroke="#141413" stroke-width="1.65"/>
+<rect x="634" y="305.525" width="18" height="10.0255" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="1.65"/>
 </g>
 <g >
 <title>17 Dec · 426,441,297 tokens · Codex 196,550,688 · Claude Code 229,890,609 · OpenCode 0</title>
-<rect x="690" y="315.814" width="18" height="12.1861" rx="0" fill="#141413" stroke="#141413" stroke-width="1.65"/>
-<rect x="690" y="301.561" width="18" height="14.2532" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="1.65"/>
+<rect x="662" y="315.814" width="18" height="12.1861" rx="0" fill="#141413" stroke="#141413" stroke-width="1.65"/>
+<rect x="662" y="301.561" width="18" height="14.2532" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="1.65"/>
 </g>
 <g >
 <title>18 Dec · 573,296,240 tokens · Codex 477,675,871 · Claude Code 95,620,369 · OpenCode 0</title>
-<rect x="718" y="298.384" width="18" height="29.6159" rx="0" fill="#141413" stroke="#141413" stroke-width="1.65"/>
-<rect x="718" y="292.456" width="18" height="5.92846" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="1.65"/>
+<rect x="690" y="298.384" width="18" height="29.6159" rx="0" fill="#141413" stroke="#141413" stroke-width="1.65"/>
+<rect x="690" y="292.456" width="18" height="5.92846" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="1.65"/>
 </g>
 <g >
 <title>19 Dec · 643,680,639 tokens · Codex 520,790,934 · Claude Code 122,889,705 · OpenCode 0</title>
-<rect x="746" y="295.711" width="18" height="32.289" rx="0" fill="#141413" stroke="#141413" stroke-width="1.65"/>
-<rect x="746" y="288.092" width="18" height="7.61916" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="1.65"/>
+<rect x="718" y="295.711" width="18" height="32.289" rx="0" fill="#141413" stroke="#141413" stroke-width="1.65"/>
+<rect x="718" y="288.092" width="18" height="7.61916" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="1.65"/>
 </g>
 <g >
 <title>20 Dec · 214,323,259 tokens · Codex 128,202,020 · Claude Code 86,121,239 · OpenCode 0</title>
-<rect x="774" y="320.051" width="18" height="7.94853" rx="0" fill="#141413" stroke="#141413" stroke-width="1.65"/>
-<rect x="774" y="314.712" width="18" height="5.33952" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="1.65"/>
+<rect x="746" y="320.051" width="18" height="7.94853" rx="0" fill="#141413" stroke="#141413" stroke-width="1.65"/>
+<rect x="746" y="314.712" width="18" height="5.33952" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="1.65"/>
 </g>
 <g >
 <title>21 Dec · 359,462,325 tokens · Codex 128,964,653 · Claude Code 230,497,672 · OpenCode 0</title>
-<rect x="802" y="320.004" width="18" height="7.99581" rx="0" fill="#141413" stroke="#141413" stroke-width="1.65"/>
-<rect x="802" y="305.713" width="18" height="14.2909" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="1.65"/>
+<rect x="774" y="320.004" width="18" height="7.99581" rx="0" fill="#141413" stroke="#141413" stroke-width="1.65"/>
+<rect x="774" y="305.713" width="18" height="14.2909" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="1.65"/>
 </g>
 <g >
 <title>22 Dec · 291,836,819 tokens · Codex 154,245,378 · Claude Code 111,023,146 · OpenCode 26,568,295</title>
-<rect x="830" y="318.437" width="18" height="9.56321" rx="0" fill="#141413" stroke="#141413" stroke-width="1.65"/>
-<rect x="830" y="311.553" width="18" height="6.88344" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="1.65"/>
-<rect x="830" y="309.906" width="18" height="1.64723" rx="0" fill="url(#shade)" stroke="#141413" stroke-width="1.65"/>
+<rect x="802" y="318.437" width="18" height="9.56321" rx="0" fill="#141413" stroke="#141413" stroke-width="1.65"/>
+<rect x="802" y="311.553" width="18" height="6.88344" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="1.65"/>
+<rect x="802" y="309.906" width="18" height="1.64723" rx="0" fill="url(#shade)" stroke="#141413" stroke-width="1.65"/>
 </g>
 <g >
 <title>23 Dec · 1,278,680,006 tokens · Codex 1,082,012,947 · Claude Code 189,538,690 · OpenCode 7,128,369</title>
-<rect x="858" y="260.915" width="18" height="67.0848" rx="0" fill="#141413" stroke="#141413" stroke-width="1.65"/>
-<rect x="858" y="249.164" width="18" height="11.7514" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="1.65"/>
-<rect x="858" y="248.064" width="18" height="1.1" rx="0" fill="url(#shade)" stroke="#141413" stroke-width="1.65"/>
+<rect x="830" y="260.915" width="18" height="67.0848" rx="0" fill="#141413" stroke="#141413" stroke-width="1.65"/>
+<rect x="830" y="249.164" width="18" height="11.7514" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="1.65"/>
+<rect x="830" y="248.064" width="18" height="1.1" rx="0" fill="url(#shade)" stroke="#141413" stroke-width="1.65"/>
 </g>
 <g >
 <title>24 Dec · 1,880,971,994 tokens · Codex 1,655,777,694 · Claude Code 223,134,933 · OpenCode 2,059,367</title>
-<rect x="886" y="225.342" width="18" height="102.658" rx="0" fill="#141413" stroke="#141413" stroke-width="1.65"/>
-<rect x="886" y="211.507" width="18" height="13.8344" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="1.65"/>
-<rect x="886" y="210.407" width="18" height="1.1" rx="0" fill="url(#shade)" stroke="#141413" stroke-width="1.65"/>
+<rect x="858" y="225.342" width="18" height="102.658" rx="0" fill="#141413" stroke="#141413" stroke-width="1.65"/>
+<rect x="858" y="211.507" width="18" height="13.8344" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="1.65"/>
+<rect x="858" y="210.407" width="18" height="1.1" rx="0" fill="url(#shade)" stroke="#141413" stroke-width="1.65"/>
 </g>
 <g >
-<title>25 Dec · 334,628,799 tokens · Codex 6,399,390 · Claude Code 328,229,409 · OpenCode 0</title>
-<rect x="914" y="326.9" width="18" height="1.1" rx="0" fill="#141413" stroke="#141413" stroke-width="1.65"/>
-<rect x="914" y="306.55" width="18" height="20.3502" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="1.65"/>
+<title>25 Dec · 675,053,179 tokens · Codex 19,588,737 · Claude Code 655,464,442 · OpenCode 0</title>
+<rect x="886" y="326.785" width="18" height="1.2145" rx="0" fill="#141413" stroke="#141413" stroke-width="1.65"/>
+<rect x="886" y="286.147" width="18" height="40.6388" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="1.65"/>
 </g>
-<text x="111" y="356" fill="#141413" font-size="16" font-family="Menlo, Consolas, Liberation Mono, monospace" font-weight="400" text-anchor="middle" letter-spacing="0" >26 Nov</text>
-<text x="251" y="356" fill="#141413" font-size="16" font-family="Menlo, Consolas, Liberation Mono, monospace" font-weight="400" text-anchor="middle" letter-spacing="0" >1 Dec</text>
-<text x="391" y="356" fill="#141413" font-size="16" font-family="Menlo, Consolas, Liberation Mono, monospace" font-weight="400" text-anchor="middle" letter-spacing="0" >6 Dec</text>
-<text x="531" y="356" fill="#141413" font-size="16" font-family="Menlo, Consolas, Liberation Mono, monospace" font-weight="400" text-anchor="middle" letter-spacing="0" >11 Dec</text>
-<text x="671" y="356" fill="#141413" font-size="16" font-family="Menlo, Consolas, Liberation Mono, monospace" font-weight="400" text-anchor="middle" letter-spacing="0" >16 Dec</text>
-<text x="811" y="356" fill="#141413" font-size="16" font-family="Menlo, Consolas, Liberation Mono, monospace" font-weight="400" text-anchor="middle" letter-spacing="0" >21 Dec</text>
-<text x="923" y="356" fill="#141413" font-size="16" font-family="Menlo, Consolas, Liberation Mono, monospace" font-weight="400" text-anchor="middle" letter-spacing="0" >25 Dec</text>
-<g transform="translate(887 214) scale(-2 2)">
+<g >
+<title>26 Dec · 623,722,153 tokens · Codex 361,455,621 · Claude Code 262,266,532 · OpenCode 0</title>
+<rect x="914" y="305.59" width="18" height="22.4102" rx="0" fill="#141413" stroke="#141413" stroke-width="1.65"/>
+<rect x="914" y="289.329" width="18" height="16.2605" rx="0" fill="url(#dither)" stroke="#141413" stroke-width="1.65"/>
+</g>
+<text x="111" y="356" fill="#141413" font-size="16" font-family="Menlo, Consolas, Liberation Mono, monospace" font-weight="400" text-anchor="middle" letter-spacing="0" >27 Nov</text>
+<text x="251" y="356" fill="#141413" font-size="16" font-family="Menlo, Consolas, Liberation Mono, monospace" font-weight="400" text-anchor="middle" letter-spacing="0" >2 Dec</text>
+<text x="391" y="356" fill="#141413" font-size="16" font-family="Menlo, Consolas, Liberation Mono, monospace" font-weight="400" text-anchor="middle" letter-spacing="0" >7 Dec</text>
+<text x="531" y="356" fill="#141413" font-size="16" font-family="Menlo, Consolas, Liberation Mono, monospace" font-weight="400" text-anchor="middle" letter-spacing="0" >12 Dec</text>
+<text x="671" y="356" fill="#141413" font-size="16" font-family="Menlo, Consolas, Liberation Mono, monospace" font-weight="400" text-anchor="middle" letter-spacing="0" >17 Dec</text>
+<text x="811" y="356" fill="#141413" font-size="16" font-family="Menlo, Consolas, Liberation Mono, monospace" font-weight="400" text-anchor="middle" letter-spacing="0" >22 Dec</text>
+<text x="923" y="356" fill="#141413" font-size="16" font-family="Menlo, Consolas, Liberation Mono, monospace" font-weight="400" text-anchor="middle" letter-spacing="0" >26 Dec</text>
+<g transform="translate(875 214) scale(2 2)">
 <path d="M0 0v19h1v-1h1v-1h1v-1h1v-1h1v2h1v2h1v2h1v1h2v-1h2v-1h1v-1h-1v-2h-1v-2h-1v-2h5v-1h-1v-1h-1v-1h-1V9h-1V8h-1V7H9V6H8V5H7V4H6V3H5V2H4V1H3V0Z" fill="#141413" stroke="#fff" stroke-width="1" />
 </g>
 <text x="47" y="405" fill="#141413" font-size="18" font-family="Menlo, Consolas, Liberation Mono, monospace" font-weight="700" text-anchor="start" letter-spacing="0" >30/30 active days</text>
-<text x="332" y="405" fill="#141413" font-size="18" font-family="Menlo, Consolas, Liberation Mono, monospace" font-weight="700" text-anchor="start" letter-spacing="0" >96.4% cache reads</text>
+<text x="332" y="405" fill="#141413" font-size="18" font-family="Menlo, Consolas, Liberation Mono, monospace" font-weight="700" text-anchor="start" letter-spacing="0" >96.3% cache reads</text>
 <text x="638" y="405" fill="#141413" font-size="18" font-family="Menlo, Consolas, Liberation Mono, monospace" font-weight="700" text-anchor="start" letter-spacing="0" >Peak 1.88B on 24 Dec</text>
 <path d="M289 382v32M593 382v32M935 375v47M945 414l24 -24m-14 24 14 -14m-4 14 4 -4" fill="none" stroke="#141413" stroke-width="2" />
 </g>
